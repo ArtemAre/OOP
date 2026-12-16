@@ -1,0 +1,6 @@
+відповідальність → клас → принцип GRASP
+перевірка наявності місця та фіксація бронювання в сеансі → Session → Information Expert
+зберігання даних бронювання (id, сеанс, місце, ціна) → Booking → Information Expert
+розрахунок ціни залежно від типу місця без умов за типом → PriceRule / Standard / Vip → Polymorphism та Protected Variations
+збереження й пошук бронювань поза доменними сутностями → BookingRepository → Pure Fabrication
+прийом запиту на бронювання, створення Booking і перетворення помилок на {"ok": False, "error": ...} → BookingController → Controller та Creator
